@@ -6,7 +6,7 @@
 
 I break things in my lab so I can learn how to defend them in real life.
 
-Currently testing live networks at **Zain South Sudan** as a Junior Pentester, and teaching ICT on the side.
+Currently testing live networks at as a Junior Pentester,doing bug bounty during my free times and teaching ICT on the side.
 
 
 ### 🛠️ What I Do
